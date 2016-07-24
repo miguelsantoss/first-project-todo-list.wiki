@@ -23,13 +23,13 @@
   'id': 0
 }
 ```
-- POST: `/api/new/item?id=$ID&name=$NAME&priority=$PRIORITY` Adds a new item with the specified name and the specified priority to the specified list
+- POST: `/api/new/item?listid=$LISTID&name=$NAME&priority=$PRIORITY` Adds a new item with the specified name and the specified priority to the specified list
 ```
 {
   'id': 0
 }
 ```
-- POST: `/api/new/item?id=$ID&name=$NAME` Also adds a new item with the specified name and puts priority to 'LOW'
+- POST: `/api/new/item?listid=$LISTID&name=$NAME` Also adds a new item with the specified name and puts priority to 'LOW'
 ```
 {
   'id': 0
